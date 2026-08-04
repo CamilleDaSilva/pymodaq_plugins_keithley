@@ -1,0 +1,9 @@
+title = 'this is the configuration file of the plugin XXX'
+
+[keithley]
+visa_timeout = 5000  # ms, communication timeout with the instrument
+visa_address_move = 'GPIB0::24::INSTR'  # default VISA address for the voltage-source actuator
+visa_address_viewer = 'GPIB1::25::INSTR'  # default VISA address for the current-measurement viewer
+default_compliance = 0.1  # A
+default_voltage_range = 20.0  # V
+default_current_range = 0.02  # A

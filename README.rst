@@ -1,44 +1,29 @@
-pymodaq_plugins_template
-########################
+pymodaq_plugins_keithley
+#########################
 
-.. the following must be adapted to your developed package, links to pypi, github  description...
-
-.. image:: https://img.shields.io/pypi/v/pymodaq_plugins_template.svg
-   :target: https://pypi.org/project/pymodaq_plugins_template/
+.. image:: https://img.shields.io/pypi/v/pymodaq_plugins_keithley.svg
+   :target: https://pypi.org/project/pymodaq_plugins_keithley/
    :alt: Latest Version
 
 .. image:: https://readthedocs.org/projects/pymodaq/badge/?version=latest
    :target: https://pymodaq.readthedocs.io/en/stable/?badge=latest
    :alt: Documentation Status
 
-.. image:: https://github.com/PyMoDAQ/pymodaq_plugins_template/workflows/Upload%20Python%20Package/badge.svg
-   :target: https://github.com/PyMoDAQ/pymodaq_plugins_template
+.. image:: https://github.com/CamilleDaSilva/pymodaq_plugins_keithley/workflows/Upload%20Python%20Package/badge.svg
+   :target: https://github.com/CamilleDaSilva/pymodaq_plugins_keithley
    :alt: Publication Status
 
-.. image:: https://github.com/PyMoDAQ/pymodaq_plugins_template/actions/workflows/Test.yml/badge.svg
-    :target: https://github.com/PyMoDAQ/pymodaq_plugins_template/actions/workflows/Test.yml
+.. image:: https://github.com/CamilleDaSilva/pymodaq_plugins_keithley/actions/workflows/Test.yml/badge.svg
+    :target: https://github.com/CamilleDaSilva/pymodaq_plugins_keithley/actions/workflows/Test.yml
 
 
-Use this template to create a repository on your account and start the development of your own PyMoDAQ plugin!
+PyMoDAQ plugin for Keithley 2400-series source-meters (voltage sourcing and current measurement).
 
 
 Authors
 =======
 
-* First Author  (myemail@xxx.org)
-* Other author (myotheremail@xxx.org)
-
-.. if needed use this field
-
-    Contributors
-    ============
-
-    * First Contributor
-    * Other Contributors
-
-.. if needed use this field
-
-  Depending on the plugin type, delete/complete the fields below
+* DA SILVA Camille (camille.dasilva.tab@gmail.com)
 
 
 Instruments
@@ -49,27 +34,12 @@ Below is the list of instruments included in this plugin
 Actuators
 +++++++++
 
-* **yyy**: control of yyy actuators
-* **xxx**: control of xxx actuators
+* **Keithley2400**: voltage sourcing on Keithley 2400-series sourcemeters (tested on 2410)
 
 Viewer0D
 ++++++++
 
-* **yyy**: control of yyy 0D detector
-* **xxx**: control of xxx 0D detector
-
-Viewer1D
-++++++++
-
-* **yyy**: control of yyy 1D detector
-* **xxx**: control of xxx 1D detector
-
-
-Viewer2D
-++++++++
-
-* **yyy**: control of yyy 2D detector
-* **xxx**: control of xxx 2D detector
+* **Keithley2400**: current measurement on Keithley 2400-series sourcemeters used as an ammeter (tested on 2420)
 
 
 PID Models
@@ -83,6 +53,6 @@ Extensions
 Installation instructions
 =========================
 
-* PyMoDAQ’s version.
-* Operating system’s version.
-* What manufacturer’s drivers should be installed to make this plugin run?
+* PyMoDAQ’s version: >= 5.2.0
+* Operating system: tested on Windows (GPIB), should also work on Linux/macOS with a compatible VISA backend.
+* Manufacturer's drivers needed: NI-VISA (or another VISA implementation, e.g. pyvisa-py) and the appropriate GPIB driver (e.g. NI-488.2) for GPIB-connected instruments.

@@ -8,7 +8,7 @@ from pymodaq.extensions.utils import CustomExt
 
 
 # todo: replace here *pymodaq_plugins_template* by your plugin package name
-from pymodaq_plugins_template.utils import Config as PluginConfig
+from pymodaq_plugins_keithley.utils import Config as PluginConfig
 
 logger = set_logger(get_module_name(__file__))
 

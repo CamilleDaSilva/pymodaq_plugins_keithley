@@ -6,26 +6,24 @@ h5exporters = false  # true if plugin contains custom h5 file exporters
 scanners = false  # true if plugin contains custom scan layout (daq_scan extensions)
 
 [urls]
-package-url = 'https://github.com/PyMoDAQ/pymodaq_plugins_template' #todo modify url by your plugin url
+package-url = 'https://github.com/CamilleDaSilva/pymodaq_plugins_keithley'
 
 [project]
-name = "pymodaq_plugins_template" #todo modify template by your plugin short name
-description = 'some word about your plugin'
+name = "pymodaq_plugins_keithley"
+description = 'PyMoDAQ plugin for Keithley 2400-series source-meters (voltage sourcing and current measurement)'
 dependencies = [
     "pymodaq>=5.2.0",
     "pymodaq_utils>=5.2.0",
     "pymodaq_gui>=5.2.0",
     "pymodaq_data>=5.2.0",
-    #todo: list here all dependencies your package may have
+    "pyvisa",
 ]
 
 authors = [
-    {name = "Name Surname", email = "myname@test.fr"},
-    #todo: list here all authors of your plugin
+    {name = "DA SILVA Camille", email = "camille.dasilva.tab@gmail.com"},
 ]
 maintainers = [
-    {name = "Name Surname", email = "myname@test.fr"},
-    #todo: list here all maintainers of your plugin
+    {name = "DA SILVA Camille", email = "camille.dasilva.tab@gmail.com"},
 ]
 
 # nottodo: leave everything below as is!
@@ -36,7 +34,7 @@ license = { file="LICENSE" }
 requires-python = ">=3.8"
 
 classifiers = [
-    "Development Status :: 5 - Production/Stable",
+    "Development Status :: 3 - Alpha",
     "Intended Audience :: Science/Research",
     "License :: OSI Approved :: MIT License",
     "Natural Language :: English",
@@ -63,4 +61,3 @@ build-backend = "hatchling.build"
 
 [tool.hatch.version]
 source = "vcs"
-
