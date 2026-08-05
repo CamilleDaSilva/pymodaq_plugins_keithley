@@ -50,7 +50,7 @@ classifiers = [
 ]
 
 [tool.hatch.build.targets.wheel]
-packages = ["pymodaq_plugins_keithley"]
+packages = ["src/pymodaq_plugins_keithley"]
 
 [build-system]
 requires = [
