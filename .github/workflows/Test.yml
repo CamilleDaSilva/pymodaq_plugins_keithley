@@ -31,7 +31,7 @@ jobs:
 
       - name: Test import of the plugin
         run: |
-          python -c "import pymodaq_plugins_keithley_dasilva; print('Plugin imported successfully')"
+          python -c "import pymodaq_plugins_keithley; print('Plugin imported successfully')"
 
       - name: Run tests (if any)
         run: |
