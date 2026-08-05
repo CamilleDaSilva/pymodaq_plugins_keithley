@@ -49,6 +49,9 @@ classifiers = [
     "Topic :: Software Development :: User Interfaces",
 ]
 
+[tool.hatch.build.targets.wheel]
+packages = ["pymodaq_plugins_keithley"]
+
 [build-system]
 requires = [
     "hatchling>=1.9.0",
